@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.controldrill/mcp",
+  "description": "List, schedule, and retrieve evidence for ControlDrill incident-response tabletop exercises.",
+  "version": "1.0.0",
+  "websiteUrl": "https://controldrill.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.controldrill.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "OAuth 2.1 bearer token (WorkOS AuthKit). Obtained automatically by MCP clients via the advertised OAuth flow; no API key.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
